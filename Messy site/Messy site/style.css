@@ -1,0 +1,90 @@
+body{
+    font-family: Times New Roman;
+    color: #2D3A4A;
+    background-color: #EEF0F8;
+    text-align: center;
+}
+.navbar {
+    text-align: center;
+    border: 2px solid #C5CBDE;
+    padding: 10px;
+    background-color: #DDE1F0;
+}
+.navbar a:hover {
+  background-color: #C5CBDE;
+  color: #1A2333;
+}
+h1{
+    color: #1A2333;
+    text-align: center;
+    border: 2px solid #C5CBDE;
+    padding: 10px;
+    background-color: #D4D9EE;
+}
+h2{
+    color: #3D4F6B;
+    text-align: center;
+}
+h3{
+    color: #5A6F8A;
+    text-align: center;
+}
+
+h4{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: #5B6FA8;
+}
+button{
+    background: #5B6FA8;
+    text-align: center;
+    color: #FFFFFF;
+}
+img{
+    width: 500px;
+    text-align: center;
+}
+p{
+    font-size: 12px;
+    text-align: center;
+    color: #5A6070;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    border: 5px solid #555
+}
+form {
+    width: 200px;
+    box-shadow: 10px #C5CBDE;
+    margin: auto;
+    outline: 3px solid rgb(162, 140, 204);
+}
+
+button {
+  margin: auto;
+  padding: 12.5px 30px;
+  border: 0;
+  border-radius: 100px;
+  background-color: #2ba8fb;
+  color: #ffffff;
+  font-weight: Bold;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+}
+
+button:hover {
+  background-color: #6fc5ff;
+  box-shadow: 0 0 20px #6fc5ff50;
+  transform: scale(1.1);
+}
+
+input{
+padding:rgb(203, 165, 205) auto;
+width: auto;
+margin: 20px auto;
+    
+}
